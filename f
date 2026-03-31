@@ -1,0 +1,1 @@
+lets test soft reset command
