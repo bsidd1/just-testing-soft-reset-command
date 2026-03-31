@@ -1,1 +1,1 @@
-lets test soft reset command
+lets test soft reset commands
